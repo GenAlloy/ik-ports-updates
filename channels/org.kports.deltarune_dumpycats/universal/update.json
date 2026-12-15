@@ -1,0 +1,23 @@
+{
+  "application_id": "org.kports.deltarune_dumpycats",
+  "version_code": 7,
+  "version": "1.0-kports",
+  "size": 972216456,
+  "sha256": "8f892fce4c8e1d60e504e13d0cdbb5b0460e7c742e4a56ce785f7a314a9aeec2",
+  "apk": "https://github.com/GenAlloy/ik-ports-updates/releases/download/org.kports.deltarune_dumpycats-universal-v7/IK-ports-DumpyCats-v7-universal.apk",
+  "certificate_sha256": "7796e1374ce424d328d51cd7efab2fb4102cc40a2ab2e0fad526a71321c08921",
+  "abis": [
+    "arm64-v8a",
+    "x86_64"
+  ],
+  "deltas": [
+    {
+      "from_version_code": 6,
+      "from_sha256": "f346f5491551033614f590150bca0bcf4f9a0492312d36efb3d2dcf13317ee22",
+      "size": 26310033,
+      "sha256": "9d99d8f1d113912af1ea3be8bdba03b3ba236694a5d9d43d07453a25efcd2cd0",
+      "url": "https://github.com/GenAlloy/ik-ports-updates/releases/download/org.kports.deltarune_dumpycats-universal-v7/from-6-to-7.kpd"
+    }
+  ],
+  "patch_only": true
+}
