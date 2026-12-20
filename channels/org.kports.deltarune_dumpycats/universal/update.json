@@ -1,10 +1,10 @@
 {
   "application_id": "org.kports.deltarune_dumpycats",
-  "version_code": 7,
+  "version_code": 24,
   "version": "1.0-kports",
-  "size": 972216456,
-  "sha256": "8f892fce4c8e1d60e504e13d0cdbb5b0460e7c742e4a56ce785f7a314a9aeec2",
-  "apk": "https://github.com/GenAlloy/ik-ports-updates/releases/download/org.kports.deltarune_dumpycats-universal-v7/IK-ports-DumpyCats-v7-universal.apk",
+  "size": 970135965,
+  "sha256": "511d4351693942f2a2ada87391f5806557848eb291e211353b1080b0c45b4927",
+  "apk": "https://github.com/GenAlloy/ik-ports-updates/releases/download/org.kports.deltarune_dumpycats-universal-v24/IK-ports-DumpyCats-v24-universal.apk",
   "certificate_sha256": "7796e1374ce424d328d51cd7efab2fb4102cc40a2ab2e0fad526a71321c08921",
   "abis": [
     "arm64-v8a",
@@ -12,11 +12,32 @@
   ],
   "deltas": [
     {
+      "from_version_code": 7,
+      "from_sha256": "8f892fce4c8e1d60e504e13d0cdbb5b0460e7c742e4a56ce785f7a314a9aeec2",
+      "size": 363844,
+      "sha256": "32d9524ec58fbdf2004be5c17dc6ff098cd3937db0dd1ef34834f894e6a4028d",
+      "url": "https://github.com/GenAlloy/ik-ports-updates/releases/download/org.kports.deltarune_dumpycats-universal-v24/from-7-to-24.kpd"
+    },
+    {
       "from_version_code": 6,
       "from_sha256": "f346f5491551033614f590150bca0bcf4f9a0492312d36efb3d2dcf13317ee22",
-      "size": 26310033,
-      "sha256": "9d99d8f1d113912af1ea3be8bdba03b3ba236694a5d9d43d07453a25efcd2cd0",
-      "url": "https://github.com/GenAlloy/ik-ports-updates/releases/download/org.kports.deltarune_dumpycats-universal-v7/from-6-to-7.kpd"
+      "size": 26390333,
+      "sha256": "980e9989073cc03a1d0d31f25fa793ea7fb4e53c631a1029ee5d17fda90b16e2",
+      "url": "https://github.com/GenAlloy/ik-ports-updates/releases/download/org.kports.deltarune_dumpycats-universal-v24/from-6-to-24.kpd"
+    },
+    {
+      "from_version_code": 22,
+      "from_sha256": "ec97953053e78dd7864f53babaea53618becc2d36adc9920e273169775475c06",
+      "size": 363844,
+      "sha256": "ecacfe0f7d162d39039acf0c1cb45ddbb963f8ba900cc1db2c717e6b2b63fa14",
+      "url": "https://github.com/GenAlloy/ik-ports-updates/releases/download/org.kports.deltarune_dumpycats-universal-v24/from-22-to-24.kpd"
+    },
+    {
+      "from_version_code": 23,
+      "from_sha256": "981b78a5dae1cfe381d6fbcf17fffa1bd1ffa811b99197793ceda473a6e8b127",
+      "size": 363844,
+      "sha256": "ecacfe0f7d162d39039acf0c1cb45ddbb963f8ba900cc1db2c717e6b2b63fa14",
+      "url": "https://github.com/GenAlloy/ik-ports-updates/releases/download/org.kports.deltarune_dumpycats-universal-v24/from-23-to-24.kpd"
     }
   ],
   "patch_only": true
